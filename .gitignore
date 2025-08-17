@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Node/Frontend
+node_modules/
+.next/
+dist/
+build/
+.vite/
+.turbo/
+.vercel/
+*.log
+
+# Env
+.env
+.env.*
+
+# Python/Backend
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Test/Coverage
+coverage/
+
+# Data/Cache
+*.sqlite
+*.db
+cache/
+backend/cache/
+
